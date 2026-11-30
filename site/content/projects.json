@@ -251,6 +251,37 @@
       ],
       "resources": [],
       "reviewedAt": "2026-11-27"
+    },
+    {
+      "id": "deepseek-private-deployment-solution",
+      "name": "DeepSeek 私有化部署与应用解决方案",
+      "summary": "展示四卡工作站的 DeepSeek 完整权重部署、公开性能基准与企业知识库接入。",
+      "category": "AI 与工程",
+      "stage": "部署方案",
+      "cover": "assets/projects/deepseek-private-deployment-solution.webp",
+      "coverAlt": "深蓝背景下展示四块显卡的工作站概念图。",
+      "coverCaption": "四卡 AI 工作站概念图。",
+      "targetUrl": "projects/deepseek-private-deployment-solution/index.html",
+      "featured": false,
+      "order": 28,
+      "intro": "面向研发团队的 DeepSeek 私有化部署方案，涵盖四卡工作站配置、原始权重部署与推理调优。",
+      "contribution": [],
+      "sections": [
+        {
+          "title": "性能与容量",
+          "text": "对比共享长前缀和超长输入场景，查看并导出 13 组公开基准数据。"
+        },
+        {
+          "title": "企业工作台",
+          "text": "展示 DeepSeek Harness 如何连接四卡推理服务与 Confluence 知识库。"
+        }
+      ],
+      "outcomes": [],
+      "limits": [
+        "性能数据来自公开基准，现场表现需结合实际部署环境验证。"
+      ],
+      "resources": [],
+      "reviewedAt": "2026-11-30"
     }
   ]
 }
