@@ -22,19 +22,19 @@
   "projects": [
     {
       "id": "cibo", "name": "词泊 Cibo", "summary": "查过的英文，留下来。把查词、发音与本机词库放进一个轻量桌面窗口。",
-      "category": "软件与网站", "stage": "Windows 内部试用", "cover": "assets/projects/cibo.webp", "coverAlt": "词泊浅深色界面，使用合成词条展示语义配色", "coverCaption": "真实前端界面，以合成词条演示；不含个人词库。",
-      "targetUrl": "#project/cibo", "featured": true, "order": 10,
-      "updatedAt": "2026-11-18T14:08:23+08:00",
+      "category": "软件与网站", "stage": "网页版 · 需登录", "cover": "assets/projects/cibo.webp", "coverAlt": "词泊浅深色界面，使用合成词条展示语义配色", "coverCaption": "真实前端界面，以合成词条演示；不含个人词库。",
+      "targetUrl": "https://cibo.black-q.com/", "featured": true, "order": 10,
+      "updatedAt": "2026-12-02T12:40:24+08:00",
       "intro": "阅读英文时，查询只是起点。词泊希望让一次查词同时完成理解、听音和保存，减少在翻译工具与个人笔记之间来回切换。",
       "contribution": ["梳理从快捷唤起、查询到保存和回看的产品路径。", "围绕桌面窗口、浅深主题与词条展示持续调整交互。", "整理 Windows 试用、安装升级和后续平台接续所需的验证记录。"],
       "sections": [
         {"title": "一次查询，看懂、听清、留下来", "text": "在桌面窗口中输入英文或中文，查看释义、例句与发音；成功结果可保存到本机词库，并通过搜索、星标再次找到。"},
         {"title": "让含义带一点颜色", "text": "根据当前中文含义选择语义色板，配合浅色与深色背景呈现整词渐变。颜色帮助组织视觉联想，不代表已经证明了记忆效果。构词提示仍需留意 AI 解释的局限。"},
-        {"title": "从产品想法到本机试用", "text": "目前保留 Windows 内部试用与设置、升级的维护记录。macOS 与 iPhone 属于后续接续方向，不等同于 Apple 平台已经发布。此页不分发安装器或接入需要凭据的服务。"}
+        {"title": "从产品想法到本机试用", "text": "Windows 桌面版仍为内部试用。本案例记录桌面版的设计及设置、升级流程。macOS 与 iPhone 适配是后续方向。"}
       ],
       "outcomes": ["有实际前端界面、查询流程和本机词库能力。", "已形成 Windows 内部试用的交付与维护记录。"],
-      "limits": ["尚无可对外访问的产品站点，本页作为项目展示入口。", "Apple 平台适配与最终设备体验仍需后续验证。"],
-      "resources": [], "reviewedAt": "2026-11-17"
+      "limits": ["词泊网页版入口已开放，使用功能需登录。", "Apple 平台适配与最终设备体验仍需后续验证。"],
+      "resources": [{"label": "打开词泊网页版（需登录）", "url": "https://cibo.black-q.com/", "kind": "external"}], "reviewedAt": "2026-12-02"
     },
     {
       "id": "ai", "name": "AI 部署与测试", "summary": "从部署配置到结果展示，整理测试条件、性能口径和方案取舍。",
