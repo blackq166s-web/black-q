@@ -31,11 +31,11 @@
   "assets/projects/small-ai-workstation-selector-screenshot-v2.webp": "9f0e5084f4622e8a8af3ec340f6ddfe20dca39cc35c9d3d8fa22d1c189b2ec6f",
   "assets/projects/small-ai-workstation-selector.webp": "2d0b5b6753995acdaed0f6256c062fb8156473b1d263a5d333ad870d79b00f5d",
   "assets/projects/three-platform-ai-benchmarks.webp": "03ff9d5b76977a3ee89b55fd47c78cc9ff9720d6d3689c63045b613128782774",
-  "content/projects.json": "73ff2c09b9e841a67949dd6a68058b1b773a9b39dd688fc5a1121da3e0d662e1",
+  "content/projects.json": "91a84150813221852b4f67c99cb59c85762197bb0b286f0f59ce1052eba70c31",
   "favicon-dark.png": "538bafa3b1de04e191fa13bab6a32bd403b2692831ffd0d746906d73975903fa",
   "favicon-light.png": "43fb601f7654b08ebe105f18eed19f6b91304a2d6608bc11ecaed78f92c258d8",
   "favicon.ico": "341d7a285ebb909ad97c5702b09f4dc4fc442658b021f24d433cdaac754bb2cf",
-  "index.html": "416d2afb8efd7dae6c05e330abe62d4934d2e219696b618758e17934437f8114",
+  "index.html": "80ecd88ced497995d54e764869e1ddc7d573fd184c5ff4ceb852dd0d86c1a11e",
   "portrait/assets/portrait.webp": "77b0dc0b11c9d0d3405ef1baaeecccb87225013cec79d2479ff60414272b8b0f",
   "portrait/assets/poster-narrow.webp": "143cba5e2fe5d8e834b9715da3b07d655fc475d09198641ef580230b344bb721",
   "portrait/assets/poster-wide.webp": "a458f2a69ed80061eb88f241f0471fde2f943ebf7f7a7a49c016fa6dccd15cda",
@@ -48,6 +48,6 @@
   "projects/deepseek-v41-flash-hardware-guide/index.html": "ee19782fee3b4c5aa462f9647c9c0e3649e1924a2c68b50d55d438415b26757f",
   "projects/keyboard-preview.html": "bb6e773aa131107ec9e5a489466d2fd0a4e178dc4c8b4a79594e24daf5579c09",
   "projects/three-platform-ai-benchmarks/index.html": "d6395f1574728ecac693943f240f20bcb66200fa7dd08ee767f8f1d76b377462",
-  "site.js": "58337dd4dec5e77dd12ccabc2c37fed6944b60518756f9ebcf9301669ffc75b2",
-  "style.css": "935920a615f6936492fc45a3abeb1dfacbcccc810ab811cd4cf9e9b3162f7b9f"
+  "site.js": "7ffcb458f6337f259d4783cf084ed90d3474b5c53870f84d523ee5b26080abed",
+  "style.css": "2297bd505b0498a9b6ad1fb5f97c323e2badfbbd44835b3b4b265872da15ca3f"
 }

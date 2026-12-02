@@ -1,4 +1,5 @@
 """Validate the portfolio and refresh the static release manifest."""
+from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlsplit
 import argparse
@@ -55,6 +56,17 @@ def check():
             assert isinstance(p[key], str) and p[key].strip(), (p['id'], key)
         assert isinstance(p['featured'], bool)
         assert isinstance(p['order'], (int, float)) and not isinstance(p['order'], bool)
+        if 'updatedAt' in p:
+            timestamp = p['updatedAt']
+            message = f"Invalid updatedAt for {p['id']}: use ISO 8601 with a timezone."
+            if not isinstance(timestamp, str) or not re.fullmatch(
+                r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})', timestamp,
+            ):
+                raise ValueError(message)
+            try:
+                datetime.fromisoformat(timestamp)
+            except ValueError as error:
+                raise ValueError(message) from error
         local_path(p['cover'])
         assert p['cover'].endswith(('.webp', '.png', '.jpg', '.svg'))
         for key in ['contribution', 'outcomes', 'limits']:

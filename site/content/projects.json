@@ -24,6 +24,7 @@
       "id": "cibo", "name": "词泊 Cibo", "summary": "查过的英文，留下来。把查词、发音与本机词库放进一个轻量桌面窗口。",
       "category": "软件与网站", "stage": "Windows 内部试用", "cover": "assets/projects/cibo.webp", "coverAlt": "词泊浅深色界面，使用合成词条展示语义配色", "coverCaption": "真实前端界面，以合成词条演示；不含个人词库。",
       "targetUrl": "#project/cibo", "featured": true, "order": 10,
+      "updatedAt": "2026-11-18T14:08:23+08:00",
       "intro": "阅读英文时，查询只是起点。词泊希望让一次查词同时完成理解、听音和保存，减少在翻译工具与个人笔记之间来回切换。",
       "contribution": ["梳理从快捷唤起、查询到保存和回看的产品路径。", "围绕桌面窗口、浅深主题与词条展示持续调整交互。", "整理 Windows 试用、安装升级和后续平台接续所需的验证记录。"],
       "sections": [
@@ -39,6 +40,7 @@
       "id": "ai", "name": "AI 部署与测试", "summary": "从部署配置到结果展示，整理测试条件、性能口径和方案取舍。",
       "category": "AI 与工程", "stage": "阶段成果整理", "cover": "assets/projects/ai.svg", "coverAlt": "部署、测试、复核、报告四个环节的工程方法示意图", "coverCaption": "依据项目工作流程制作的方法示意图，不含真实客户数据。",
       "targetUrl": "#project/ai", "featured": true, "order": 20,
+      "updatedAt": "2026-11-18T14:08:23+08:00",
       "intro": "模型能运行，只是部署工作的开始。更有价值的是说明运行条件、测试边界，以及一份结果能支持哪些实际判断。这里整理的是相关工作方法，不将不同条件下的测试直接当作硬件排名。",
       "contribution": ["参与环境部署、模型服务测试及故障排查资料整理。", "梳理上下文长度、并发、首字等待与输出速度的展示口径。", "将部署方案、测试记录和报告组织为可复核的浏览入口。"],
       "sections": [
@@ -54,6 +56,7 @@
       "id": "keyboard", "name": "AI 键盘", "summary": "以 64 键、三个 AI 键和旋钮为起点，探索三板结构与软硬件交互。",
       "category": "硬件与制作", "stage": "设计基线留存", "cover": "assets/projects/keyboard.webp", "coverAlt": "AI 键盘 v0.7 分层 CAD 评审图", "coverCaption": "来自归档设计的 CAD 分层图，包含几何假设，尚未实物验证。",
       "targetUrl": "#project/keyboard", "featured": true, "order": 30,
+      "updatedAt": "2026-11-18T14:08:23+08:00",
       "intro": "希望把常用输入与 AI 操作放在触手可及的位置。现有成果围绕布局、板件分工、结构空间和接口形成了一份可以继续设计的基线。",
       "contribution": ["整理主键区、顶部三个 AI 键与旋钮的使用设想。", "推进三块板的职责、接口和结构空间定义。", "保存 CAD 预览、模型与接续检查，区分设计草案和制造资料。"],
       "sections": [
@@ -69,6 +72,7 @@
       "id": "game", "name": "这幕不算！", "summary": "扮演不肯按剧本演的木偶，改写舞台法则，闯出剧院。",
       "category": "游戏", "stage": "可玩 Demo", "cover": "assets/projects/off-script-key-art.webp", "coverAlt": "红色幕布之间透出金光，一只木偶站在幕缝前", "coverCaption": "根据游戏标题画面制作的封面插画。",
       "targetUrl": "#project/game", "featured": false, "order": 40,
+      "updatedAt": "2026-11-27T16:51:34+08:00",
       "intro": "把“改写舞台规则”作为玩法构想，讨论玩家如何利用共享规则创造机会，而不是只给角色增加数值。这个项目保留设定与验证问题，展示探索过程。",
       "contribution": ["整理怪诞剧院、木偶与改写规则的项目设定。", "梳理规则如何影响近远战斗、目标顺序与构筑选择。", "将规则逻辑、技术实现和玩家觉得好玩拆成不同的验证问题。"],
       "sections": [
@@ -92,6 +96,7 @@
       "targetUrl": "https://compute-axis.black-q.com/",
       "featured": false,
       "order": 25,
+      "updatedAt": "2026-11-20T10:32:01+08:00",
       "intro": "为在本地运行大模型的人提供硬件规格对照和配置初筛。",
       "contribution": [],
       "sections": [
@@ -127,6 +132,7 @@
       "targetUrl": "https://seventh-wound.black-q.com/",
       "featured": false,
       "order": 0,
+      "updatedAt": "2026-11-27T20:43:37+08:00",
       "intro": "在无尽敌潮中生存的俯视角浏览器射击游戏。",
       "contribution": [],
       "sections": [
@@ -154,6 +160,7 @@
       "targetUrl": "https://small-ai-workstation-selector.black-q.com/",
       "featured": false,
       "order": 26,
+      "updatedAt": "2026-11-24T13:50:35+08:00",
       "intro": "给准备在小型工作站上运行 Qwen3.6-35B-A3B 的人一个对比入口。",
       "contribution": [],
       "sections": [
@@ -182,6 +189,7 @@
       "coverCaption": "取自脱敏报告的性能测试页。",
       "featured": false,
       "order": 21,
+      "updatedAt": "2026-11-24T11:30:38+08:00",
       "intro": "这份交互报告记录小型 AI 服务器上的模型部署配置和实测结果。",
       "contribution": [],
       "sections": [
@@ -210,6 +218,7 @@
       "targetUrl": "projects/three-platform-ai-benchmarks/index.html",
       "featured": false,
       "order": 22,
+      "updatedAt": "2026-11-27T15:49:31+08:00",
       "intro": "可切换两项指标、四档输入与图表刻度，并查看对应测试条件和公开来源。",
       "contribution": [],
       "sections": [
@@ -237,6 +246,7 @@
       "targetUrl": "projects/deepseek-v41-flash-hardware-guide/index.html",
       "featured": false,
       "order": 27,
+      "updatedAt": "2026-11-27T15:58:22+08:00",
       "intro": "围绕 DeepSeek V4.1 Flash 的本地部署，从工作站到企业级 GPU 与 NPU 配置提供选型参考。",
       "contribution": [],
       "sections": [
@@ -264,6 +274,7 @@
       "targetUrl": "projects/deepseek-private-deployment-solution/index.html",
       "featured": false,
       "order": 28,
+      "updatedAt": "2026-11-30T23:20:52+08:00",
       "intro": "面向研发团队的 DeepSeek 私有化部署方案，涵盖四卡工作站配置、原始权重部署与推理调优。",
       "contribution": [],
       "sections": [

@@ -88,12 +88,12 @@ function projectCard(p){
 function workIndex(selected, visible){
   const filter=(name, url, current)=>`<a class="pill" href="${esc(url)}" data-work-filter${current?' aria-current="true"':''}>${esc(name)}</a>`;
   const filters=categoryNames().map(name=>filter(name,categoryUrl(name),name===selected));
-  return `<section class="page-title work-region"><small>WORK / 持续更新的作品集合</small><h1>完成的<br>与还在探索的</h1></section>
+  return `<section class="page-title work-region"><h1>完成的与还在探索的</h1></section>
     <section class="section work-region" aria-label="作品列表">
       <nav class="work-filters" aria-label="作品分类">
         ${filter('全部','#work',selected===null)}${filters.join('')}
       </nav>
-      <p class="work-count" role="status">${visible.length} 件作品</p>
+      <p class="work-count" role="status">${visible.length} 件作品 · 最近更新优先</p>
       ${visible.length?`<ul class="work-grid" role="list">${visible.map(projectCard).join('')}</ul>`:'<p class="work-empty">作品正在整理。</p>'}
     </section>`;
 }
@@ -526,7 +526,11 @@ async function start(){
     if(!Array.isArray(payload.projects)||!payload.site)throw new Error('项目数据格式不正确');
 
     const visible=payload.projects.filter(project=>project.published!==false)
-      .sort((a,b)=>(a.order??0)-(b.order??0));
+      .sort((a,b)=>{
+        const aUpdated=Date.parse(a.updatedAt)||0;
+        const bUpdated=Date.parse(b.updatedAt)||0;
+        return (bUpdated-aUpdated)||(a.order??0)-(b.order??0);
+      });
     const ids=new Set(visible.map(project=>project.id));
     if(ids.size!==visible.length||visible.some(project=>!/^[a-z0-9-]+$/.test(project.id))){
       throw new Error('项目标识需要唯一且有效');

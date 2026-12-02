@@ -4,9 +4,14 @@
 
 ## 更新作品
 
-1. 收到子页面、封面、项目名与描述后，在 `site/content/projects.json` 中维护作品条目。按已确认的阶段和分类填写 `stage` 与 `category`，为 `cover` 填站点相对路径，为 `coverAlt` 填替代文本。沿用稳定的 `id`，用 `order` 调整顺序。
+1. 收到子页面、封面、项目名与描述后，在 `site/content/projects.json` 中维护作品条目。按已确认的阶段和分类填写 `stage` 与 `category`，为 `cover` 填站点相对路径，为 `coverAlt` 填替代文本。沿用稳定的 `id`。
 2. 点击目标使用 `targetUrl`，可为 `#project/<id>`、`projects/<slug>/index.html` 或已经确认公开的 HTTPS 地址。详情内容通过 `intro`、`contribution`、`sections`、`outcomes`、`limits`、`resources` 维护。设置 `published: false` 会从页面隐藏条目，JSON 仍可访问。
 3. 涉及同步时记录来源仓库、提交、文件范围和本地定制。按 [README](../README.md#构建与测试) 刷新字库及清单，核对分类、封面、点击目标、返回路径与手机布局。
+4. 新增作品或实质改动卡片、封面、详情与入口时，同步设置 `updatedAt` 为带时区的 ISO 8601 时间，例如 `2026-11-27T20:43:37+08:00`。同一时间按 `order` 从小到大排列。旧数据缺少时间时排在有时间的卡片后。
+
+## 作品页标题与更新排序
+
+作品页将双行大标题收为单行，缩短标题到分类和卡片的间距。最初本地试验在 1280px、390px、320px 测得卡片列表顶部依次上移 260px、197px、175px。发布基于 `4d8d7df`，并将 11 月 30 日上线的 DeepSeek 私有化部署与应用解决方案纳入排序。11 张卡片的初始时间来自正式分支的最近实质更新，包含公开入口变化。全部与分类列表共用时间倒序规则，回退基线为 `4d8d7df`。
 
 ## 发布与回退
 
